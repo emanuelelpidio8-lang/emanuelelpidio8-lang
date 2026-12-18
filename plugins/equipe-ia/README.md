@@ -44,3 +44,9 @@ Depois é só pedir normalmente (ex.: "monta minha previsão de caixa") ou chama
 - **sair-na-imprensa** — Encontra ângulos de notícia sobre o negócio, escreve release e pitch para jornalistas e lista veículos (assessoria de imprensa faça-você-mesmo).
 - **diagnostico-de-pagina** — Faz diagnóstico de site, landing page, perfil do Instagram ou Google Meu Negócio: clareza da oferta, conversão, confiança, SEO básico e celular.
 - **plano-de-marketing-anual** — Monta o plano de marketing do ano: metas, público, canais, calendário de datas comemorativas, campanhas mês a mês e orçamento.
+
+### Carreira
+- **busca-de-vagas** — Procura vagas, dá nota pelo currículo, adapta currículo e carta, registra na planilha e envia resumo diário.
+
+## Agentes
+- **cacador-de-vagas** — roda a rotina completa de busca de vagas (pode ser agendado para todo dia).

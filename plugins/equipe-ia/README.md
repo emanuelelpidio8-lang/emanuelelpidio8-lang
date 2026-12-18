@@ -49,4 +49,6 @@ Depois é só pedir normalmente (ex.: "monta minha previsão de caixa") ou chama
 - **busca-de-vagas** — Procura vagas, dá nota pelo currículo, adapta currículo e carta, registra na planilha e envia resumo diário.
 
 ## Agentes
+- **web-designer** — cria e melhora sites, landing pages e portfólios, do briefing ao código publicado.
+- **editor-de-video** — edita vídeos para Reels/TikTok/Shorts/YouTube com FFmpeg: cortes, legendas, áudio, cor e thumbnail.
 - **cacador-de-vagas** — roda a rotina completa de busca de vagas (pode ser agendado para todo dia).

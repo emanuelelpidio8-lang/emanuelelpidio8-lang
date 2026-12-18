@@ -1,0 +1,16 @@
+{
+  "name": "emanuel-skills",
+  "owner": {
+    "name": "Emanuel Elpidio"
+  },
+  "metadata": {
+    "description": "Skills em português para pequenos negócios."
+  },
+  "plugins": [
+    {
+      "name": "equipe-ia",
+      "source": "./plugins/equipe-ia",
+      "description": "Skills em português para pequenos negócios: dinheiro, clientes, vendas, equipe, organização e marketing."
+    }
+  ]
+}
